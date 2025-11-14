@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo de Productos - Mi E-commerce</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo-container">
+        <!-- Opción 1: Usar texto -->
+        <!--  <h1>🛒 MI E-COMMERCE</h1> -->
+        <!--  <p>Tu tienda de confianza</p> -->
+        <!-- Opción 2: Usar imagen de logo (descomenta para usar) -->
+        <img src="imagenes/logonike.jpg" alt="Logo Mi E-commerce" />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+          <li><a href="historia.html">Nuestra Historia</a></li>
+          <li><a href="catalogo.html">Catálogo de Productos</a></li>
+          <li><a href="cotizacion.html">Cotiza tu Pedido</a></li>
+          <li><a href="creditos.html">Créditos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container">
+      <div class="section">
+        <h2>Catálogo de Productos</h2>
+        <p>
+          Descubre nuestra amplia variedad de productos seleccionados
+          especialmente para ti. Cada artículo ha sido cuidadosamente elegido
+          para garantizar la mejor calidad y precio.
+        </p>
+
+        <!-- PRODUCTOS GRID -->
+        <!-- PERSONALIZABLE: Cambia la información y las imágenes de cada producto -->
+        <div class="products-grid">
+          <!-- PRODUCTO 1 -->
+          <div class="product-card">
+            <img
+              src="imagenes/imagen1.jpg"
+              alt="Producto 1"
+              class="product-image"
+              onerror="this.src='https://via.placeholder.com/250x200/3498db/ffffff?text=Producto+1'"
+            />
+            <div class="product-info">
+              <p class="product-code">Código: PROD-001</p>
+              <h3 class="product-name">camisas deportivas</h3>
+              <p class="product-description">
+                Descripción detallada del producto 1. Alta calidad y durabilidad
+                garantizada. Ideal para uso diario.
+              </p>
+              <p class="product-price">$49.99</p>
+            </div>
+          </div>
+
+          <!-- PRODUCTO 2 -->
+          <div class="product-card">
+            <img
+              src="imagenes/imagen3.jpg"
+              alt="Producto 2"
+              class="product-image"
+              onerror="this.src='https://via.placeholder.com/250x200/e74c3c/ffffff?text=Producto+2'"
+            />
+            <div class="product-info">
+              <p class="product-code">Código: PROD-002</p>
+              <h3 class="product-name">medias deportivas</h3>
+              <p class="product-description">
+                Descripción detallada del producto 2. Excelente relación
+                calidad-precio. Diseño moderno y funcional.
+              </p>
+              <p class="product-price">$29.99</p>
+            </div>
+          </div>
+
+          <!-- PRODUCTO 3 -->
+          <div class="product-card">
+            <img
+              src="imagenes/imagen2.jpg"
+              alt="Producto 3"
+              class="product-image"
+              onerror="this.src='https://via.placeholder.com/250x200/2ecc71/ffffff?text=Producto+3'"
+            />
+            <div class="product-info">
+              <p class="product-code">Código: PROD-003</p>
+              <h3 class="product-name">guayos para futbol</h3>
+              <p class="product-description">
+                Descripción detallada del producto 3. El favorito de nuestros
+                clientes. Garantía extendida incluida.
+              </p>
+              <p class="product-price">$89.99</p>
+            </div>
+          </div>
+
+          <!-- PRODUCTO 4 -->
+          <div class="product-card">
+            <img
+              src="imagenes/imagen4.jpg"
+              alt="Producto 4"
+              class="product-image"
+              onerror="this.src='https://via.placeholder.com/250x200/f39c12/ffffff?text=Producto+4'"
+            />
+            <div class="product-info">
+              <p class="product-code">Código: PROD-004</p>
+              <h3 class="product-name">conjunto deportivo</h3>
+              <p class="product-description">
+                Descripción detallada del producto 4. Innovador y funcional.
+                Perfecto para profesionales.
+              </p>
+              <p class="product-price">$49.99</p>
+            </div>
+          </div>
+
+          <!-- PUEDES AGREGAR MÁS PRODUCTOS COPIANDO Y PEGANDO ESTE BLOQUE -->
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Sobre Nosotros</h3>
+          <p>
+            Somos tu tienda de confianza con los mejores productos y servicio al
+            cliente excepcional.
+          </p>
+          <p>Comprometidos con la excelencia desde 2014.</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Ubicación</h3>
+          <p>📍 calle #74-45</p>
+          <p>Valledupar, Cesar - Colombia</p>
+          <p>📞 Teléfono: (305) 456-7890</p>
+          <p>✉️ Email: info@miecommerce.com</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Síguenos</h3>
+          <div class="social-links">
+            <a href="https://www.facebook.com" target="_blank" title="Facebook">
+              <img src="imagenes/facebook.png" alt="Facebook" />
+            </a>
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              title="Instagram"
+            >
+              <img src="imagenes/instagram.png" alt="Instagram" />
+            </a>
+            <a
+              href="https://wa.me/573001234567"
+              target="_blank"
+              title="WhatsApp"
+            >
+              <img src="imagenes/whatsapp.png" alt="WhatsApp" />
+            </a>
+            <a href="https://www.youtube.com" target="_blank" title="YouTube">
+              <img src="imagenes/youtube.png" alt="YouTube" />
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Instituciones</h3>
+          <div class="institutional-logos">
+            <img
+              src="imagenes/logo-gobernacion.png"
+              alt="Gobernación del Cesar"
+              onerror="this.src='https://via.placeholder.com/150x80/ffffff/2c3e50?text=Gobernacion+Cesar'"
+            />
+            <img
+              src="imagenes/logo-upc.png"
+              alt="Universidad Popular del Cesar"
+              onerror="this.src='https://via.placeholder.com/150x80/ffffff/2c3e50?text=UPC'"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Mi E-commerce. Todos los derechos reservados.</p>
+        <p>Desarrollado por estudiantes de la Universidad Popular del Cesar</p>
+      </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
